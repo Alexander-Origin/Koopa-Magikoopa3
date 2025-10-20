@@ -1,0 +1,9 @@
+{
+  "name": "Magikoopa Class",
+  "type": "class",
+  "entries": [
+    "Playable full caster class for D&D 2024.",
+    "Includes subclasses: Grand Advisor, Arcane Prankster, Reality Shaper.",
+    "Full spell list integration and chaos-based mechanics."
+  ]
+}
